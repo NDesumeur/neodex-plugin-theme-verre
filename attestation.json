@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeverre",
   "repo": "NDesumeur/neodex-plugin-theme-verre",
-  "version": "1.0.0",
-  "sha256": "62f304c6757e2584c3be11779358782727cf4c94a95451830d7b7d3185ff4f87",
-  "approvedAt": "2026-11-22T19:05:25.572Z",
+  "version": "1.1.0",
+  "sha256": "66030ef00f89279ba4baafa73243513de32f8c68e109d5abedea473896889d44",
+  "approvedAt": "2026-12-25T02:28:41.898Z",
   "neobase": ">=4.1.0",
-  "signature": "lI12S/PGHWWB4FKw7u3e0DMo3Wk6m5EoSsizFDQDkvsfZFTYNjjzjta58ddTQvuJz7sx40nPNCHylGe6uv1WBw=="
+  "signature": "S515CR+8w6SrJ8/acFHX4zNuKpEdXnwsY/RiNMZ4QMhjisxORo1rUSx3cbjh95AzqmYRyAVReimhhsQhWbHgBQ=="
 }
