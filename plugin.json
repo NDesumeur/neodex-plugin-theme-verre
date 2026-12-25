@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeverre",
   "name": "Thème Verre dépoli",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#d4e2ff",
       "third": "#ff9ad5",
       "lift": 2.2,
-      "about": "Moderne : panneaux translucides et flous, coins arrondis, texte net."
+      "about": "Moderne : panneaux translucides et flous, coins arrondis, texte net.",
+      "css": "verre.css",
+      "taskbar": "verre-barre.css"
     }
   ]
 }

@@ -1,0 +1,5 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=verre] body{--barF:linear-gradient(0deg,rgb(var(--d12)),color-mix(in srgb,#fff 8%,rgb(var(--d12))))}
+[data-style=verre] body::before{height:1px;background:rgba(255,255,255,.16);box-shadow:none}
+[data-style=verre] #start{border-radius:10px}
+[data-style=verre] .app{border-radius:10px}
